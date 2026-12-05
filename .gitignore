@@ -28,3 +28,6 @@ Thumbs.db
 *.jar
 *.war
 *.ear
+
+# Local Maven repository used by cloudstack.build.yaml
+.mvn-repo/
